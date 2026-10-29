@@ -1,6 +1,7 @@
 package org.baltimorecityschools.quizzappp;
 
 import android.content.Intent;
+import android.media.MediaPlayer;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
@@ -12,12 +13,13 @@ import androidx.appcompat.app.AppCompatActivity;
 import org.baltimorecityschools.quizzappp.R;
 
 public class MainActivity extends AppCompatActivity {
+    private MediaPlayer mediaPlayer;
 
     Button trueButton, falseButton, nextButton, finishedButton;
 
     Button languageButton;
     Question q1, q2, q3, q4, q5, q6, q7, q8, q9, q10;
-    TextView questionTV, questionNumberTV; // Added questionNumberTV variable
+    TextView questionTV, questionNumberTV;
     Question currentQ;
 
     Question[] questionsBank;
@@ -25,6 +27,8 @@ public class MainActivity extends AppCompatActivity {
     int score;
 
     boolean userAns;
+
+
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -48,11 +52,12 @@ public class MainActivity extends AppCompatActivity {
         currentQ = questionsBank[currentNum];
 
         questionTV = findViewById(R.id.questionText);
-        questionNumberTV = findViewById(R.id.questionNumberText); // Connected XML ID to Java
+        questionNumberTV = findViewById(R.id.questionNumberText);
         trueButton = findViewById(R.id.trueButton);
         falseButton = findViewById(R.id.falseButton);
         nextButton = findViewById(R.id.nextButton);
         finishedButton = findViewById(R.id.finishedButton);
+        mediaPlayer = mediaPlayer.create(MainActivity.this,R.raw.fur_elise);
 
 
         questionNumberTV.setText("Question " + (currentNum + 1) + " of " + questionsBank.length);
@@ -64,12 +69,11 @@ public class MainActivity extends AppCompatActivity {
             public void onClick(View v) {
                 userAns = true;
                 if (userAns == currentQ.getcorrectAns()) {
-                    Toast.makeText(MainActivity.this,
-                            "You are right", Toast.LENGTH_SHORT).show();
+                    Toast.makeText(MainActivity.this,  R.string.right_ans, Toast.LENGTH_SHORT).show();
                     score++;
+                    mediaPlayer.start();
                 } else {
-                    Toast.makeText(MainActivity.this,
-                            "You are wrong", Toast.LENGTH_SHORT).show();
+                    Toast.makeText(MainActivity.this, R.string.wrong_ans, Toast.LENGTH_SHORT).show();
                 }
             }
         });
@@ -79,12 +83,10 @@ public class MainActivity extends AppCompatActivity {
             public void onClick(View v) {
                 userAns = false;
                 if (userAns == currentQ.getcorrectAns()) {
-                    Toast.makeText(MainActivity.this,
-                            "You are right", Toast.LENGTH_SHORT).show();
+                    Toast.makeText(MainActivity.this, R.string.right_ans, Toast.LENGTH_SHORT).show();
                     score++;
                 } else {
-                    Toast.makeText(MainActivity.this,
-                            "You are wrong", Toast.LENGTH_SHORT).show();
+                    Toast.makeText(MainActivity.this, R.string.wrong_ans, Toast.LENGTH_SHORT).show();
                 }
             }
         });
@@ -93,19 +95,18 @@ public class MainActivity extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 if (currentNum < questionsBank.length - 1) {
-                    Toast.makeText(MainActivity.this,
-                            "Next question!", Toast.LENGTH_SHORT).show();
+                    Toast.makeText(MainActivity.this, R.string.NQ, Toast.LENGTH_SHORT).show();
                     currentNum++;
                     currentQ = questionsBank[currentNum];
 
 
-                    // Updates the question text
+
                     questionTV.setText(currentQ.getqPrompt());
 
-                    // Updates the question number display dynamically (e.g. Question 2 of 10)
+
                     questionNumberTV.setText("Question " + (currentNum + 1) + " of " + questionsBank.length);
                 } else {
-                    Toast.makeText(MainActivity.this, "No more questions, click Finish Button", Toast.LENGTH_SHORT).show();
+                    Toast.makeText(MainActivity.this, R.string.DoneQ, Toast.LENGTH_SHORT).show();
                 }
             }
         });

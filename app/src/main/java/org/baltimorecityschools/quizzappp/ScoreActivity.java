@@ -27,6 +27,7 @@ public class ScoreActivity extends AppCompatActivity {
         score = 0;
         incoming = getIntent();
 
+
         numQ = incoming.getIntExtra("TOTAL_KEY", 0);
         score = incoming.getIntExtra("SCORE_KEY", 0);
         scoreDisplayTextView.setText(score + "/" + numQ );
