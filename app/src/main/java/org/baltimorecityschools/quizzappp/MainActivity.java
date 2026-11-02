@@ -3,6 +3,7 @@ package org.baltimorecityschools.quizzappp;
 import android.content.Intent;
 import android.media.MediaPlayer;
 import android.os.Bundle;
+import android.util.Log;
 import android.view.View;
 import android.widget.Button;
 import android.widget.TextView;
@@ -35,16 +36,17 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-        q1 = new Question(getString(R.string.q_Beethoven), true);
-        q2 = new Question(getString(R.string.q_Mozart), false);
-        q3 = new Question(getString(R.string.q_Handel), true);
-        q4 = new Question(getString(R.string.q_Cello), false);
-        q5 = new Question(getString(R.string.q_Vivaldi), true);
-        q6 = new Question(getString(R.string.q_piano), false);
-        q7 = new Question(getString(R.string.q_piccolo), true);
-        q8 = new Question(getString(R.string.q_Bach), false);
-        q9 = new Question(getString(R.string.q_forte), false);
-        q10 = new Question(getString(R.string.q_Edvard), false);
+       q1 = new Question(getString(R.string.q_Beethoven), true,R.raw.fur_elise);
+//       Log.d("aaa", q1.toString());
+        q2 = new Question(getString(R.string.q_Mozart), false,R.raw.mozart_allegro);
+//        q3 = new Question(getString(R.string.q_Handel), true);
+//        q4 = new Question(getString(R.string.q_Cello), false);
+//        q5 = new Question(getString(R.string.q_Vivaldi), true);
+//        q6 = new Question(getString(R.string.q_piano), false);  
+//        q7 = new Question(getString(R.string.q_piccolo), true);
+//        q8 = new Question(getString(R.string.q_Bach), false);
+//        q9 = new Question(getString(R.string.q_forte), false);
+//        q10 = new Question(getString(R.string.q_Edvard), false);
         questionsBank = new Question[]{q1, q2, q3, q4, q5, q6, q7, q8, q9, q10};
 
         currentNum = 0;
@@ -58,6 +60,7 @@ public class MainActivity extends AppCompatActivity {
         nextButton = findViewById(R.id.nextButton);
         finishedButton = findViewById(R.id.finishedButton);
         mediaPlayer = mediaPlayer.create(MainActivity.this,R.raw.fur_elise);
+
 
 
         questionNumberTV.setText("Question " + (currentNum + 1) + " of " + questionsBank.length);
@@ -85,6 +88,7 @@ public class MainActivity extends AppCompatActivity {
                 if (userAns == currentQ.getcorrectAns()) {
                     Toast.makeText(MainActivity.this, R.string.right_ans, Toast.LENGTH_SHORT).show();
                     score++;
+                    mediaPlayer.start();
                 } else {
                     Toast.makeText(MainActivity.this, R.string.wrong_ans, Toast.LENGTH_SHORT).show();
                 }
@@ -98,11 +102,12 @@ public class MainActivity extends AppCompatActivity {
                     Toast.makeText(MainActivity.this, R.string.NQ, Toast.LENGTH_SHORT).show();
                     currentNum++;
                     currentQ = questionsBank[currentNum];
+                    mediaPlayer.stop();
 
 
 
                     questionTV.setText(currentQ.getqPrompt());
-
+                    mediaPlayer = MediaPlayer.create(MainActivity.this, currentQ.getMusic());
 
                     questionNumberTV.setText("Question " + (currentNum + 1) + " of " + questionsBank.length);
                 } else {
