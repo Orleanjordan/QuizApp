@@ -25,4 +25,13 @@
         android:textSize="24sp"
         android:textColor="#172B4D" />
 
+
+    <Button
+        android:id="@+id/emailSent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:text="sent to your email"
+        android:textSize="20dp"/>
+
 </LinearLayout>
