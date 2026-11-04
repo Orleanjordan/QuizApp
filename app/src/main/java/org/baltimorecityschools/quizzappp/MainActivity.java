@@ -36,10 +36,10 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-       q1 = new Question(getString(R.string.q_Beethoven), true,R.raw.fur_elise);
+        q1 = new Question(getString(R.string.q_Beethoven), true,R.raw.fur_elise);
 //       Log.d("aaa", q1.toString());
         q2 = new Question(getString(R.string.q_Mozart), false,R.raw.mozart_allegro);
-//        q3 = new Question(getString(R.string.q_Handel), true);
+        q3 = new Question(getString(R.string.q_Camille_Saint_Saens), true, R.raw.rondocapriccioso);
 //        q4 = new Question(getString(R.string.q_Cello), false);
 //        q5 = new Question(getString(R.string.q_Vivaldi), true);
 //        q6 = new Question(getString(R.string.q_piano), false);  
