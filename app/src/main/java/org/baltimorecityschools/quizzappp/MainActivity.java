@@ -40,10 +40,10 @@ public class MainActivity extends AppCompatActivity {
 //       Log.d("aaa", q1.toString());
         q2 = new Question(getString(R.string.q_Mozart), false,R.raw.mozart_allegro);
         q3 = new Question(getString(R.string.q_Camille_Saint_Saens), true, R.raw.rondocapriccioso);
-//        q4 = new Question(getString(R.string.q_Cello), false);
-//        q5 = new Question(getString(R.string.q_Vivaldi), true);
-//        q6 = new Question(getString(R.string.q_piano), false);  
-//        q7 = new Question(getString(R.string.q_piccolo), true);
+        q4 = new Question(getString(R.string.q_edward_Elgar), false, R.raw.salutdamour);
+        q5 = new Question(getString(R.string.q_Vivaldi), true, R.raw.antoniovivaldi);
+        q6 = new Question(getString(R.string.q_Pauldesenneville), true, R.raw.mariagedamour );
+        q7 = new Question(getString(R.string.q_dmitriShostakovich ), true);
 //        q8 = new Question(getString(R.string.q_Bach), false);
 //        q9 = new Question(getString(R.string.q_forte), false);
 //        q10 = new Question(getString(R.string.q_Edvard), false);
