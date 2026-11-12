@@ -7,6 +7,10 @@
     <string name="false_BTN">False</string>
     <string name="next_Q">Next Question</string>
     <string name="finish_BTN">Finish — View Score</string>
+    <string name="qqpropt">Question</string>
+    <string name="oof">of</string>
+
+
     <string name="quiz_title">Quiz Completed — Score</string>
     <string name="right_ans">Correct Answer</string>
     <string name="wrong_ans">Incorrect Answer</string>
@@ -15,14 +19,32 @@
     <string name="DoneQ">No more questions, please click the "Finish" button</string>
 
     <!-- Music Questions -->
-    <string name="q_Beethoven">Ludwig van Beethoven continued to compose and write music after becoming completely deaf.</string> <!-- true -->
-    <string name="q_Mozart">Wolfgang Amadeus Mozart was born in Russia.</string> <!-- False -->
+    <string name="q_Beethoven">Ludwig van Beethoven continued to compose and write music after becoming completely deaf.</string> <!-- true Q1 -->
+
+
+
+    <string name="q_Mozart">Wolfgang Amadeus Mozart was born in Russia.</string> <!-- False                      Q2-->
+
+
     <string name="q_Camille_Saint_Saens">Camille Saint-Saëns prohibited his famous suite, The Carnival of the Animals, from being performed publicly during his lifetime because he worried it would ruin his reputation as a serious composer.</string> <!-- true -->
+<!--    Q3-->
+
     <string name="q_edward_Elgar">Edward Elgar’s famous Pomp and Circumstance March No. 1—commonly played at graduation ceremonies—was originally composed for the coronation of King Edward VII.</string>
+
+
     <string name="q_Vivaldi">Antonio Vivaldi was famously nicknamed \"The Red Priest\" due to his hair color and clerical status.</string> <!-- True -->
-    <string name="q_Pauldesenneville">    </string> <!-- Update -->
-    <string name="q_piccolo"></string> <!-- Update -->
-    <string name="q_Bach">Johann Sebastian Bach had only 3 children in his lifetime.</string> <!-- false (20 children)-->
-    <string name="q_forte"></string>    <!-- Update -->
-    <string name="q_Edvard"></string> <!-- Update -->
+
+    <string name="q_Pauldesenneville">  Paul de Senneville co-composed the famous 1976 instrumental piece "Ballade pour Adeline," which became a global hit and launched the career of pianist Richard Clayderman.  </string> <!-- Update -->
+
+
+    <string name="q_dmitriShostakovich">Dmitri Shostakovich composed his famous Symphony No. 5 as a direct public response after being criticized by Soviet authorities under Joseph Stalin.</string> <!-- Update -->
+
+
+    <string name="q_pablo_de_Sarasate">Pablo de Sarasate was born in Italy and spent the majority of his career performing in Venetian opera houses.</string> <!-- false (20 children)-->
+
+
+    <string name="q_Paganini"> Niccolò Paganini was so virtuosic that persistent rumors claimed he had made a pact with the devil in exchange for his extraordinary musical talent. </string>    <!-- Update -->
+
+
+    <string name="q_Bach">Johann Sebastian Bach came from a long and prominent family of musicians in Germany.</string> <!-- Update -->
 </resources>

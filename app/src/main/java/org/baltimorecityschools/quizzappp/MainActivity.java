@@ -43,10 +43,10 @@ public class MainActivity extends AppCompatActivity {
         q4 = new Question(getString(R.string.q_edward_Elgar), false, R.raw.salutdamour);
         q5 = new Question(getString(R.string.q_Vivaldi), true, R.raw.antoniovivaldi);
         q6 = new Question(getString(R.string.q_Pauldesenneville), true, R.raw.mariagedamour );
-        q7 = new Question(getString(R.string.q_dmitriShostakovich ), true);
-//        q8 = new Question(getString(R.string.q_Bach), false);
-//        q9 = new Question(getString(R.string.q_forte), false);
-//        q10 = new Question(getString(R.string.q_Edvard), false);
+        q7 = new Question(getString(R.string.q_dmitriShostakovich), true, R.raw.waltzno2);
+        q8 = new Question(getString(R.string.q_pablo_de_Sarasate), false,R.raw.zigeunerweisen);
+        q9 = new Question(getString(R.string.q_Paganini), true, R.raw.paganinilacampanella);
+        q10 = new Question(getString(R.string.q_Bach), true,R.raw.partitano2);
         questionsBank = new Question[]{q1, q2, q3, q4, q5, q6, q7, q8, q9, q10};
 
         currentNum = 0;
