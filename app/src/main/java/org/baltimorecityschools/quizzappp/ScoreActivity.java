@@ -28,9 +28,11 @@ public class ScoreActivity extends AppCompatActivity {
     int numQ;
     String[] andress;
     String subject;
-    Button emailSent, btnSend;
+    Button emailSent, btnSend, leaderboardBTN ;
     String body;
     int score;
+
+
     TextView scoreDisplayTextView;
     highScoreEntry hSE;
 
@@ -48,7 +50,7 @@ public class ScoreActivity extends AppCompatActivity {
         scoreDisplayTextView = findViewById(R.id.scoreDisplayTextView);
         btnSend = findViewById(R.id.btnSend);
         nameET = findViewById(R.id.nameET);
-
+        leaderboardBTN = findViewById(R.id.btnGreenLeaderBoard);
 
         incoming = getIntent();
         numQ = incoming.getIntExtra("TOTAL_KEY", 0);
@@ -81,12 +83,31 @@ public class ScoreActivity extends AppCompatActivity {
             public void onClick(View v) {
                 String userName = nameET.getText().toString().trim();
                 hSE = new highScoreEntry(userName, score);
-                myRef.setValue(hSE);
+
+
+                String key = myRef.push().getKey();
+
+                myRef.child(key).setValue(hSE);
+
+
+            }
+        });
+
+
+
+
+        leaderboardBTN.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
 
 
 
 
 
+
+
+                Intent intent = new Intent(ScoreActivity.this, HighScoreActivity.class);
+                startActivity(intent);
 
 
 
@@ -98,7 +119,23 @@ public class ScoreActivity extends AppCompatActivity {
 
             }
         });
+
+
+
+
+
+
+
+
+
+
+
     }
+
+
+
+
+
 
 
 
