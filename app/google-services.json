@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "480689380486",
+    "firebase_url": "https://high-score-activity-default-rtdb.firebaseio.com",
+    "project_id": "high-score-activity",
+    "storage_bucket": "high-score-activity.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:480689380486:android:7802db3cd4c600e5490507",
+        "android_client_info": {
+          "package_name": "org.baltimorecityschools.quizzappp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGfjFplcQPQu2lzdBrd26lvp2yVR3Djyo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

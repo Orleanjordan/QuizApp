@@ -13,7 +13,7 @@ import androidx.appcompat.app.AppCompatActivity;
 
 public class MainActivity extends AppCompatActivity {
 
-      
+
 
     private MediaPlayer mediaPlayer;
     Button trueButton, falseButton, nextButton, finishedButton, backButton;

@@ -23,12 +23,11 @@
     <string name="q_Beethoven">Ludwig van Beethoven continued to compose and write music after becoming completely deaf.</string> <!-- true Q1 -->
 
 
-
     <string name="q_Mozart">Wolfgang Amadeus Mozart was born in Russia.</string> <!-- False                      Q2-->
 
 
     <string name="q_Camille_Saint_Saens">Camille Saint-Saëns prohibited his famous suite, The Carnival of the Animals, from being performed publicly during his lifetime because he worried it would ruin his reputation as a serious composer.</string> <!-- true -->
-<!--    Q3-->
+    <!--    Q3-->
 
     <string name="q_edward_Elgar">Edward Elgar’s famous Pomp and Circumstance March No. 1—commonly played at graduation ceremonies—was originally composed for the coronation of King Edward VII.</string>
 
